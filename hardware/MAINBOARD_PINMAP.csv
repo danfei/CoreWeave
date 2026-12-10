@@ -1,0 +1,27 @@
+GPIO,Function,Notes
+GP0,BYTE0 drive,AO3400A gate
+GP1,BYTE1 drive,AO3400A gate
+GP2,BYTE2 drive,AO3400A gate
+GP3,BYTE3 drive,AO3400A gate
+GP4,BYTE4 drive,AO3400A gate
+GP5,BYTE5 drive,AO3400A gate
+GP6,BYTE6 drive,AO3400A gate
+GP7,BYTE7 drive,AO3400A gate
+GP8,PROGRAM card detect,active low
+GP9,DATA card detect,active low
+GP10,MODE button,active low
+GP11,LCD RS,
+GP12,LCD E,
+GP13,LCD D4,
+GP14,LCD D5,
+GP15,LCD D6,
+GP16,LCD D7,
+GP17,HC165 /PL,low=parallel load high=shift
+GP18,HC165 clock,
+GP19,HC165 serial data,final DATA QH
+GP20,UART1 TX,external 64x64 display handshake link
+GP21,UART1 RX,external 64x64 display handshake link
+GP22,LED LATCH,new 74HC595 panel
+GP26,LED CLOCK,new 74HC595 panel
+GP27,LED DATA,new 74HC595 panel
+GP28,Rotary ADC,no software inversion; clockwise BYTE0 to BYTE7 on validated board

@@ -1,0 +1,17 @@
+Code,Instruction,Meaning
+00,NOP,No operation
+1n,LDA Dn,ACC <- DATA[n]
+2n,ADD Dn,ACC <- ACC + DATA[n]
+3n,SUB Dn,ACC <- ACC - DATA[n]
+4n,AND Dn,ACC <- ACC AND DATA[n]
+5n,OR Dn,ACC <- ACC OR DATA[n]
+6n,XOR Dn,ACC <- ACC XOR DATA[n]
+7n,CMP Dn,Compare ACC with DATA[n]
+80,OUT,OUT <- ACC
+9n,JMP n,Jump to n
+An,JZ n,Jump if Z=1
+Bn,JNZ n,Jump if Z=0
+C0,SHL,Shift ACC left
+D0,SHR,Shift ACC right
+E0,ROL,Circular rotate ACC left
+F0,HALT,Halt CPU

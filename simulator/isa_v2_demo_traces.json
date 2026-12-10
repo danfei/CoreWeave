@@ -1,0 +1,8560 @@
+{
+  "chase": {
+    "program_hex": "40 02 36 61 00 00 00 00",
+    "data_hex": "01 00 00 00 00 00 00 00",
+    "outputs": [
+      {
+        "run_id": 1,
+        "seq": 1,
+        "value": 1,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 2,
+        "value": 2,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 3,
+        "value": 4,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 4,
+        "value": 8,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 5,
+        "value": 16,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 6,
+        "value": 32,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 7,
+        "value": 64,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 8,
+        "value": 128,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 9,
+        "value": 1,
+        "source": "A",
+        "pc": 1
+      }
+    ],
+    "final": {
+      "a": 1,
+      "b": 0,
+      "out": 1,
+      "c": 0,
+      "cmp": null,
+      "pc": 2,
+      "status": "RUNNING",
+      "out_seq": 9
+    },
+    "steps": [
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 0,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 0,
+        "ir": 64,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 1,
+          "value": 1,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 2,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 2,
+        "ir": 54,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 2,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 2,
+          "b": 0,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 2,
+          "value": 2,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 0,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 4,
+          "b": 0,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 2,
+        "ir": 54,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 4,
+          "b": 0,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 4,
+          "b": 0,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 4,
+          "b": 0,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 4,
+          "b": 0,
+          "out": 4,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 3,
+          "value": 4,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 4,
+          "b": 0,
+          "out": 4,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 8,
+          "b": 0,
+          "out": 4,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 2,
+        "ir": 54,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 8,
+          "b": 0,
+          "out": 4,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 8,
+          "b": 0,
+          "out": 4,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 8,
+          "b": 0,
+          "out": 4,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 8,
+          "b": 0,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 4,
+          "value": 8,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 8,
+          "b": 0,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 16,
+          "b": 0,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 2,
+        "ir": 54,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 16,
+          "b": 0,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 16,
+          "b": 0,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 16,
+          "b": 0,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 16,
+          "b": 0,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 5,
+          "value": 16,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 16,
+          "b": 0,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 32,
+          "b": 0,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 2,
+        "ir": 54,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 32,
+          "b": 0,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 32,
+          "b": 0,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 32,
+          "b": 0,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 32,
+          "b": 0,
+          "out": 32,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 6,
+          "value": 32,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 32,
+          "b": 0,
+          "out": 32,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 64,
+          "b": 0,
+          "out": 32,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 2,
+        "ir": 54,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 64,
+          "b": 0,
+          "out": 32,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 64,
+          "b": 0,
+          "out": 32,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 64,
+          "b": 0,
+          "out": 32,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 64,
+          "b": 0,
+          "out": 64,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 7,
+          "value": 64,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 64,
+          "b": 0,
+          "out": 64,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 128,
+          "b": 0,
+          "out": 64,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 2,
+        "ir": 54,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 128,
+          "b": 0,
+          "out": 64,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 128,
+          "b": 0,
+          "out": 64,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 128,
+          "b": 0,
+          "out": 64,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 128,
+          "b": 0,
+          "out": 128,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 8,
+          "value": 128,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 128,
+          "b": 0,
+          "out": 128,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 128,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 2,
+        "ir": 54,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 128,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 128,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 128,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 9,
+          "value": 1,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      }
+    ]
+  },
+  "blink": {
+    "program_hex": "10 02 33 61 00 00 00 00",
+    "data_hex": "00 00 00 00 00 00 00 00",
+    "outputs": [
+      {
+        "run_id": 1,
+        "seq": 1,
+        "value": 0,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 2,
+        "value": 255,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 3,
+        "value": 0,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 4,
+        "value": 255,
+        "source": "A",
+        "pc": 1
+      }
+    ],
+    "final": {
+      "a": 255,
+      "b": 0,
+      "out": 255,
+      "c": 0,
+      "cmp": null,
+      "pc": 2,
+      "status": "RUNNING",
+      "out_seq": 4
+    },
+    "steps": [
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 0,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 0,
+        "ir": 16,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 1,
+          "value": 0,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 255,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 2,
+        "ir": 51,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 255,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 255,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 255,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 255,
+          "b": 0,
+          "out": 255,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 2,
+          "value": 255,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 255,
+          "b": 0,
+          "out": 255,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 255,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 2,
+        "ir": 51,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 255,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 255,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 255,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 3,
+          "value": 0,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 255,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 2,
+        "ir": 51,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 255,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 255,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 3,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 255,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 255,
+          "b": 0,
+          "out": 255,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 4,
+          "value": 255,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      }
+    ]
+  },
+  "fibonacci": {
+    "program_hex": "40 02 14 20 96 61 00 00",
+    "data_hex": "01 00 00 00 00 00 00 00",
+    "outputs": [
+      {
+        "run_id": 1,
+        "seq": 1,
+        "value": 1,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 2,
+        "value": 1,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 3,
+        "value": 2,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 4,
+        "value": 3,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 5,
+        "value": 5,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 6,
+        "value": 8,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 7,
+        "value": 13,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 8,
+        "value": 21,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 9,
+        "value": 34,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 10,
+        "value": 55,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 11,
+        "value": 89,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 12,
+        "value": 144,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 13,
+        "value": 233,
+        "source": "A",
+        "pc": 1
+      }
+    ],
+    "final": {
+      "a": 121,
+      "b": 233,
+      "out": 233,
+      "c": 1,
+      "cmp": null,
+      "pc": 6,
+      "status": "HALT",
+      "out_seq": 13
+    },
+    "steps": [
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 0,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 0,
+        "ir": 64,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 1,
+          "value": 1,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 0,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 2,
+          "value": 1,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 2,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 2,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 2,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 2,
+          "b": 1,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 3,
+          "value": 2,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 1,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 1,
+          "b": 2,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 2,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 3,
+          "b": 2,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 2,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 3,
+          "b": 2,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 2,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 3,
+          "b": 2,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 2,
+          "out": 2,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 3,
+          "b": 2,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 4,
+          "value": 3,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 2,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 2,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 5,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 5,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 5,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 5,
+          "b": 3,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 5,
+          "value": 5,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 3,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 3,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 8,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 8,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 8,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 8,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 8,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 8,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 8,
+          "b": 5,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 6,
+          "value": 8,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 8,
+          "b": 5,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 5,
+          "b": 8,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 8,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 13,
+          "b": 8,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 13,
+          "b": 8,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 13,
+          "b": 8,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 13,
+          "b": 8,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 13,
+          "b": 8,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 13,
+          "b": 8,
+          "out": 8,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 13,
+          "b": 8,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 7,
+          "value": 13,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 13,
+          "b": 8,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 8,
+          "b": 13,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 8,
+          "b": 13,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 21,
+          "b": 13,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 13,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 21,
+          "b": 13,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 13,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 21,
+          "b": 13,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 13,
+          "out": 13,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 21,
+          "b": 13,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 8,
+          "value": 21,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 13,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 13,
+          "b": 21,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 13,
+          "b": 21,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 34,
+          "b": 21,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 34,
+          "b": 21,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 34,
+          "b": 21,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 34,
+          "b": 21,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 34,
+          "b": 21,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 34,
+          "b": 21,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 34,
+          "b": 21,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 9,
+          "value": 34,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 34,
+          "b": 21,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 21,
+          "b": 34,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 34,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 55,
+          "b": 34,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 34,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 55,
+          "b": 34,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 34,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 55,
+          "b": 34,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 34,
+          "out": 34,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 55,
+          "b": 34,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 10,
+          "value": 55,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 34,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 34,
+          "b": 55,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 34,
+          "b": 55,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 89,
+          "b": 55,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 89,
+          "b": 55,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 89,
+          "b": 55,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 89,
+          "b": 55,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 89,
+          "b": 55,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 89,
+          "b": 55,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 89,
+          "b": 55,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 11,
+          "value": 89,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 89,
+          "b": 55,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 55,
+          "b": 89,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 89,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 144,
+          "b": 89,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 144,
+          "b": 89,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 144,
+          "b": 89,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 144,
+          "b": 89,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 144,
+          "b": 89,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 144,
+          "b": 89,
+          "out": 89,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 144,
+          "b": 89,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 12,
+          "value": 144,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 144,
+          "b": 89,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 89,
+          "b": 144,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 89,
+          "b": 144,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 233,
+          "b": 144,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 233,
+          "b": 144,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 233,
+          "b": 144,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 233,
+          "b": 144,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 233,
+          "b": 144,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 5,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 233,
+          "b": 144,
+          "out": 144,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 233,
+          "b": 144,
+          "out": 233,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 13,
+          "value": 233,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 233,
+          "b": 144,
+          "out": 233,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "after": {
+          "a": 144,
+          "b": 233,
+          "out": 233,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "executed_pc": 2,
+        "ir": 20,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 144,
+          "b": 233,
+          "out": 233,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "after": {
+          "a": 121,
+          "b": 233,
+          "out": 233,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "executed_pc": 3,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 121,
+          "b": 233,
+          "out": 233,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "after": {
+          "a": 121,
+          "b": 233,
+          "out": 233,
+          "c": 1,
+          "cmp": null,
+          "pc": 6,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "executed_pc": 4,
+        "ir": 150,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 121,
+          "b": 233,
+          "out": 233,
+          "c": 1,
+          "cmp": null,
+          "pc": 6,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "after": {
+          "a": 121,
+          "b": 233,
+          "out": 233,
+          "c": 1,
+          "cmp": null,
+          "pc": 6,
+          "status": "HALT",
+          "out_seq": 13
+        },
+        "executed_pc": 6,
+        "ir": 0,
+        "output": null,
+        "error": null
+      }
+    ]
+  },
+  "triangular": {
+    "program_hex": "40 13 02 24 20 62 00 00",
+    "data_hex": "01 00 00 00 00 00 00 00",
+    "outputs": [
+      {
+        "run_id": 1,
+        "seq": 1,
+        "value": 1,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 2,
+        "value": 3,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 3,
+        "value": 6,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 4,
+        "value": 10,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 5,
+        "value": 15,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 6,
+        "value": 21,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 7,
+        "value": 28,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 8,
+        "value": 36,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 9,
+        "value": 45,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 10,
+        "value": 55,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 11,
+        "value": 66,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 12,
+        "value": 78,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 13,
+        "value": 91,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 14,
+        "value": 105,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 15,
+        "value": 120,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 16,
+        "value": 136,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 17,
+        "value": 153,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 18,
+        "value": 171,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 19,
+        "value": 190,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 20,
+        "value": 210,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 21,
+        "value": 231,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 22,
+        "value": 253,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 23,
+        "value": 20,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 24,
+        "value": 44,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 25,
+        "value": 69,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 26,
+        "value": 95,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 27,
+        "value": 122,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 28,
+        "value": 150,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 29,
+        "value": 179,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 30,
+        "value": 209,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 31,
+        "value": 240,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 32,
+        "value": 16,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 33,
+        "value": 49,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 34,
+        "value": 83,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 35,
+        "value": 118,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 36,
+        "value": 154,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 37,
+        "value": 191,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 38,
+        "value": 229,
+        "source": "A",
+        "pc": 2
+      },
+      {
+        "run_id": 1,
+        "seq": 39,
+        "value": 12,
+        "source": "A",
+        "pc": 2
+      }
+    ],
+    "final": {
+      "a": 12,
+      "b": 39,
+      "out": 12,
+      "c": 1,
+      "cmp": null,
+      "pc": 3,
+      "status": "RUNNING",
+      "out_seq": 39
+    },
+    "steps": [
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 0,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 0,
+        "ir": 64,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 1,
+          "b": 1,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 1,
+        "ir": 19,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 1,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 1,
+          "value": 1,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 1,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 1,
+          "b": 2,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 2,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 3,
+          "b": 2,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 2,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 3,
+          "b": 2,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 2,
+          "out": 1,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 3,
+          "b": 2,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 2,
+          "value": 3,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 2,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 3,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 6,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 6,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 6,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 6,
+          "b": 3,
+          "out": 3,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 6,
+          "b": 3,
+          "out": 6,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 3,
+          "value": 6,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 6,
+          "b": 3,
+          "out": 6,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 6,
+          "b": 4,
+          "out": 6,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 6,
+          "b": 4,
+          "out": 6,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 10,
+          "b": 4,
+          "out": 6,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 10,
+          "b": 4,
+          "out": 6,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 10,
+          "b": 4,
+          "out": 6,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 10,
+          "b": 4,
+          "out": 6,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 10,
+          "b": 4,
+          "out": 10,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 4,
+          "value": 10,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 10,
+          "b": 4,
+          "out": 10,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 10,
+          "b": 5,
+          "out": 10,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 10,
+          "b": 5,
+          "out": 10,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 15,
+          "b": 5,
+          "out": 10,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 15,
+          "b": 5,
+          "out": 10,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 15,
+          "b": 5,
+          "out": 10,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 15,
+          "b": 5,
+          "out": 10,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 15,
+          "b": 5,
+          "out": 15,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 5,
+          "value": 15,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 15,
+          "b": 5,
+          "out": 15,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 15,
+          "b": 6,
+          "out": 15,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 15,
+          "b": 6,
+          "out": 15,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 21,
+          "b": 6,
+          "out": 15,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 6,
+          "out": 15,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 21,
+          "b": 6,
+          "out": 15,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 6,
+          "out": 15,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 21,
+          "b": 6,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 6,
+          "value": 21,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 6,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 21,
+          "b": 7,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 21,
+          "b": 7,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 28,
+          "b": 7,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 28,
+          "b": 7,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 28,
+          "b": 7,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 28,
+          "b": 7,
+          "out": 21,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 28,
+          "b": 7,
+          "out": 28,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 7,
+          "value": 28,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 28,
+          "b": 7,
+          "out": 28,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 28,
+          "b": 8,
+          "out": 28,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 28,
+          "b": 8,
+          "out": 28,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 36,
+          "b": 8,
+          "out": 28,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 36,
+          "b": 8,
+          "out": 28,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 36,
+          "b": 8,
+          "out": 28,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 36,
+          "b": 8,
+          "out": 28,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 7
+        },
+        "after": {
+          "a": 36,
+          "b": 8,
+          "out": 36,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 8,
+          "value": 36,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 36,
+          "b": 8,
+          "out": 36,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 36,
+          "b": 9,
+          "out": 36,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 36,
+          "b": 9,
+          "out": 36,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 45,
+          "b": 9,
+          "out": 36,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 45,
+          "b": 9,
+          "out": 36,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 45,
+          "b": 9,
+          "out": 36,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 45,
+          "b": 9,
+          "out": 36,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 8
+        },
+        "after": {
+          "a": 45,
+          "b": 9,
+          "out": 45,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 9,
+          "value": 45,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 45,
+          "b": 9,
+          "out": 45,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 45,
+          "b": 10,
+          "out": 45,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 45,
+          "b": 10,
+          "out": 45,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 55,
+          "b": 10,
+          "out": 45,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 10,
+          "out": 45,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 55,
+          "b": 10,
+          "out": 45,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 10,
+          "out": 45,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 9
+        },
+        "after": {
+          "a": 55,
+          "b": 10,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 10,
+          "value": 55,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 10,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 55,
+          "b": 11,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 55,
+          "b": 11,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 66,
+          "b": 11,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 66,
+          "b": 11,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 66,
+          "b": 11,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 66,
+          "b": 11,
+          "out": 55,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 10
+        },
+        "after": {
+          "a": 66,
+          "b": 11,
+          "out": 66,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 11,
+          "value": 66,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 66,
+          "b": 11,
+          "out": 66,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 66,
+          "b": 12,
+          "out": 66,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 66,
+          "b": 12,
+          "out": 66,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 78,
+          "b": 12,
+          "out": 66,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 78,
+          "b": 12,
+          "out": 66,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 78,
+          "b": 12,
+          "out": 66,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 78,
+          "b": 12,
+          "out": 66,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 11
+        },
+        "after": {
+          "a": 78,
+          "b": 12,
+          "out": 78,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 12,
+          "value": 78,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 78,
+          "b": 12,
+          "out": 78,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 78,
+          "b": 13,
+          "out": 78,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 78,
+          "b": 13,
+          "out": 78,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 91,
+          "b": 13,
+          "out": 78,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 91,
+          "b": 13,
+          "out": 78,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 91,
+          "b": 13,
+          "out": 78,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 91,
+          "b": 13,
+          "out": 78,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 12
+        },
+        "after": {
+          "a": 91,
+          "b": 13,
+          "out": 91,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 13,
+          "value": 91,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 91,
+          "b": 13,
+          "out": 91,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "after": {
+          "a": 91,
+          "b": 14,
+          "out": 91,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 91,
+          "b": 14,
+          "out": 91,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "after": {
+          "a": 105,
+          "b": 14,
+          "out": 91,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 105,
+          "b": 14,
+          "out": 91,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "after": {
+          "a": 105,
+          "b": 14,
+          "out": 91,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 105,
+          "b": 14,
+          "out": 91,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 13
+        },
+        "after": {
+          "a": 105,
+          "b": 14,
+          "out": 105,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 14
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 14,
+          "value": 105,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 105,
+          "b": 14,
+          "out": 105,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 14
+        },
+        "after": {
+          "a": 105,
+          "b": 15,
+          "out": 105,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 14
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 105,
+          "b": 15,
+          "out": 105,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 14
+        },
+        "after": {
+          "a": 120,
+          "b": 15,
+          "out": 105,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 14
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 120,
+          "b": 15,
+          "out": 105,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 14
+        },
+        "after": {
+          "a": 120,
+          "b": 15,
+          "out": 105,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 14
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 120,
+          "b": 15,
+          "out": 105,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 14
+        },
+        "after": {
+          "a": 120,
+          "b": 15,
+          "out": 120,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 15
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 15,
+          "value": 120,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 120,
+          "b": 15,
+          "out": 120,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 15
+        },
+        "after": {
+          "a": 120,
+          "b": 16,
+          "out": 120,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 15
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 120,
+          "b": 16,
+          "out": 120,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 15
+        },
+        "after": {
+          "a": 136,
+          "b": 16,
+          "out": 120,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 15
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 136,
+          "b": 16,
+          "out": 120,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 15
+        },
+        "after": {
+          "a": 136,
+          "b": 16,
+          "out": 120,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 15
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 136,
+          "b": 16,
+          "out": 120,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 15
+        },
+        "after": {
+          "a": 136,
+          "b": 16,
+          "out": 136,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 16
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 16,
+          "value": 136,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 136,
+          "b": 16,
+          "out": 136,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 16
+        },
+        "after": {
+          "a": 136,
+          "b": 17,
+          "out": 136,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 16
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 136,
+          "b": 17,
+          "out": 136,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 16
+        },
+        "after": {
+          "a": 153,
+          "b": 17,
+          "out": 136,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 16
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 153,
+          "b": 17,
+          "out": 136,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 16
+        },
+        "after": {
+          "a": 153,
+          "b": 17,
+          "out": 136,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 16
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 153,
+          "b": 17,
+          "out": 136,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 16
+        },
+        "after": {
+          "a": 153,
+          "b": 17,
+          "out": 153,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 17
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 17,
+          "value": 153,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 153,
+          "b": 17,
+          "out": 153,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 17
+        },
+        "after": {
+          "a": 153,
+          "b": 18,
+          "out": 153,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 17
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 153,
+          "b": 18,
+          "out": 153,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 17
+        },
+        "after": {
+          "a": 171,
+          "b": 18,
+          "out": 153,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 17
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 171,
+          "b": 18,
+          "out": 153,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 17
+        },
+        "after": {
+          "a": 171,
+          "b": 18,
+          "out": 153,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 17
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 171,
+          "b": 18,
+          "out": 153,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 17
+        },
+        "after": {
+          "a": 171,
+          "b": 18,
+          "out": 171,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 18
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 18,
+          "value": 171,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 171,
+          "b": 18,
+          "out": 171,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 18
+        },
+        "after": {
+          "a": 171,
+          "b": 19,
+          "out": 171,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 18
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 171,
+          "b": 19,
+          "out": 171,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 18
+        },
+        "after": {
+          "a": 190,
+          "b": 19,
+          "out": 171,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 18
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 190,
+          "b": 19,
+          "out": 171,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 18
+        },
+        "after": {
+          "a": 190,
+          "b": 19,
+          "out": 171,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 18
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 190,
+          "b": 19,
+          "out": 171,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 18
+        },
+        "after": {
+          "a": 190,
+          "b": 19,
+          "out": 190,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 19
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 19,
+          "value": 190,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 190,
+          "b": 19,
+          "out": 190,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 19
+        },
+        "after": {
+          "a": 190,
+          "b": 20,
+          "out": 190,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 19
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 190,
+          "b": 20,
+          "out": 190,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 19
+        },
+        "after": {
+          "a": 210,
+          "b": 20,
+          "out": 190,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 19
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 210,
+          "b": 20,
+          "out": 190,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 19
+        },
+        "after": {
+          "a": 210,
+          "b": 20,
+          "out": 190,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 19
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 210,
+          "b": 20,
+          "out": 190,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 19
+        },
+        "after": {
+          "a": 210,
+          "b": 20,
+          "out": 210,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 20
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 20,
+          "value": 210,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 210,
+          "b": 20,
+          "out": 210,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 20
+        },
+        "after": {
+          "a": 210,
+          "b": 21,
+          "out": 210,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 20
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 210,
+          "b": 21,
+          "out": 210,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 20
+        },
+        "after": {
+          "a": 231,
+          "b": 21,
+          "out": 210,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 20
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 231,
+          "b": 21,
+          "out": 210,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 20
+        },
+        "after": {
+          "a": 231,
+          "b": 21,
+          "out": 210,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 20
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 231,
+          "b": 21,
+          "out": 210,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 20
+        },
+        "after": {
+          "a": 231,
+          "b": 21,
+          "out": 231,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 21
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 21,
+          "value": 231,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 231,
+          "b": 21,
+          "out": 231,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 21
+        },
+        "after": {
+          "a": 231,
+          "b": 22,
+          "out": 231,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 21
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 231,
+          "b": 22,
+          "out": 231,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 21
+        },
+        "after": {
+          "a": 253,
+          "b": 22,
+          "out": 231,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 21
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 253,
+          "b": 22,
+          "out": 231,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 21
+        },
+        "after": {
+          "a": 253,
+          "b": 22,
+          "out": 231,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 21
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 253,
+          "b": 22,
+          "out": 231,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 21
+        },
+        "after": {
+          "a": 253,
+          "b": 22,
+          "out": 253,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 22
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 22,
+          "value": 253,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 253,
+          "b": 22,
+          "out": 253,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 22
+        },
+        "after": {
+          "a": 253,
+          "b": 23,
+          "out": 253,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 22
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 253,
+          "b": 23,
+          "out": 253,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 22
+        },
+        "after": {
+          "a": 20,
+          "b": 23,
+          "out": 253,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 22
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 20,
+          "b": 23,
+          "out": 253,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 22
+        },
+        "after": {
+          "a": 20,
+          "b": 23,
+          "out": 253,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 22
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 20,
+          "b": 23,
+          "out": 253,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 22
+        },
+        "after": {
+          "a": 20,
+          "b": 23,
+          "out": 20,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 23
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 23,
+          "value": 20,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 20,
+          "b": 23,
+          "out": 20,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 23
+        },
+        "after": {
+          "a": 20,
+          "b": 24,
+          "out": 20,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 23
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 20,
+          "b": 24,
+          "out": 20,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 23
+        },
+        "after": {
+          "a": 44,
+          "b": 24,
+          "out": 20,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 23
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 44,
+          "b": 24,
+          "out": 20,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 23
+        },
+        "after": {
+          "a": 44,
+          "b": 24,
+          "out": 20,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 23
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 44,
+          "b": 24,
+          "out": 20,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 23
+        },
+        "after": {
+          "a": 44,
+          "b": 24,
+          "out": 44,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 24
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 24,
+          "value": 44,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 44,
+          "b": 24,
+          "out": 44,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 24
+        },
+        "after": {
+          "a": 44,
+          "b": 25,
+          "out": 44,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 24
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 44,
+          "b": 25,
+          "out": 44,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 24
+        },
+        "after": {
+          "a": 69,
+          "b": 25,
+          "out": 44,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 24
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 69,
+          "b": 25,
+          "out": 44,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 24
+        },
+        "after": {
+          "a": 69,
+          "b": 25,
+          "out": 44,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 24
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 69,
+          "b": 25,
+          "out": 44,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 24
+        },
+        "after": {
+          "a": 69,
+          "b": 25,
+          "out": 69,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 25
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 25,
+          "value": 69,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 69,
+          "b": 25,
+          "out": 69,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 25
+        },
+        "after": {
+          "a": 69,
+          "b": 26,
+          "out": 69,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 25
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 69,
+          "b": 26,
+          "out": 69,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 25
+        },
+        "after": {
+          "a": 95,
+          "b": 26,
+          "out": 69,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 25
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 95,
+          "b": 26,
+          "out": 69,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 25
+        },
+        "after": {
+          "a": 95,
+          "b": 26,
+          "out": 69,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 25
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 95,
+          "b": 26,
+          "out": 69,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 25
+        },
+        "after": {
+          "a": 95,
+          "b": 26,
+          "out": 95,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 26
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 26,
+          "value": 95,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 95,
+          "b": 26,
+          "out": 95,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 26
+        },
+        "after": {
+          "a": 95,
+          "b": 27,
+          "out": 95,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 26
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 95,
+          "b": 27,
+          "out": 95,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 26
+        },
+        "after": {
+          "a": 122,
+          "b": 27,
+          "out": 95,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 26
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 122,
+          "b": 27,
+          "out": 95,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 26
+        },
+        "after": {
+          "a": 122,
+          "b": 27,
+          "out": 95,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 26
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 122,
+          "b": 27,
+          "out": 95,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 26
+        },
+        "after": {
+          "a": 122,
+          "b": 27,
+          "out": 122,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 27
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 27,
+          "value": 122,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 122,
+          "b": 27,
+          "out": 122,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 27
+        },
+        "after": {
+          "a": 122,
+          "b": 28,
+          "out": 122,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 27
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 122,
+          "b": 28,
+          "out": 122,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 27
+        },
+        "after": {
+          "a": 150,
+          "b": 28,
+          "out": 122,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 27
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 150,
+          "b": 28,
+          "out": 122,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 27
+        },
+        "after": {
+          "a": 150,
+          "b": 28,
+          "out": 122,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 27
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 150,
+          "b": 28,
+          "out": 122,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 27
+        },
+        "after": {
+          "a": 150,
+          "b": 28,
+          "out": 150,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 28
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 28,
+          "value": 150,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 150,
+          "b": 28,
+          "out": 150,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 28
+        },
+        "after": {
+          "a": 150,
+          "b": 29,
+          "out": 150,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 28
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 150,
+          "b": 29,
+          "out": 150,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 28
+        },
+        "after": {
+          "a": 179,
+          "b": 29,
+          "out": 150,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 28
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 179,
+          "b": 29,
+          "out": 150,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 28
+        },
+        "after": {
+          "a": 179,
+          "b": 29,
+          "out": 150,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 28
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 179,
+          "b": 29,
+          "out": 150,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 28
+        },
+        "after": {
+          "a": 179,
+          "b": 29,
+          "out": 179,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 29
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 29,
+          "value": 179,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 179,
+          "b": 29,
+          "out": 179,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 29
+        },
+        "after": {
+          "a": 179,
+          "b": 30,
+          "out": 179,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 29
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 179,
+          "b": 30,
+          "out": 179,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 29
+        },
+        "after": {
+          "a": 209,
+          "b": 30,
+          "out": 179,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 29
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 209,
+          "b": 30,
+          "out": 179,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 29
+        },
+        "after": {
+          "a": 209,
+          "b": 30,
+          "out": 179,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 29
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 209,
+          "b": 30,
+          "out": 179,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 29
+        },
+        "after": {
+          "a": 209,
+          "b": 30,
+          "out": 209,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 30
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 30,
+          "value": 209,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 209,
+          "b": 30,
+          "out": 209,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 30
+        },
+        "after": {
+          "a": 209,
+          "b": 31,
+          "out": 209,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 30
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 209,
+          "b": 31,
+          "out": 209,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 30
+        },
+        "after": {
+          "a": 240,
+          "b": 31,
+          "out": 209,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 30
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 240,
+          "b": 31,
+          "out": 209,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 30
+        },
+        "after": {
+          "a": 240,
+          "b": 31,
+          "out": 209,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 30
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 240,
+          "b": 31,
+          "out": 209,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 30
+        },
+        "after": {
+          "a": 240,
+          "b": 31,
+          "out": 240,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 31
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 31,
+          "value": 240,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 240,
+          "b": 31,
+          "out": 240,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 31
+        },
+        "after": {
+          "a": 240,
+          "b": 32,
+          "out": 240,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 31
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 240,
+          "b": 32,
+          "out": 240,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 31
+        },
+        "after": {
+          "a": 16,
+          "b": 32,
+          "out": 240,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 31
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 16,
+          "b": 32,
+          "out": 240,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 31
+        },
+        "after": {
+          "a": 16,
+          "b": 32,
+          "out": 240,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 31
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 16,
+          "b": 32,
+          "out": 240,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 31
+        },
+        "after": {
+          "a": 16,
+          "b": 32,
+          "out": 16,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 32
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 32,
+          "value": 16,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 16,
+          "b": 32,
+          "out": 16,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 32
+        },
+        "after": {
+          "a": 16,
+          "b": 33,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 32
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 16,
+          "b": 33,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 32
+        },
+        "after": {
+          "a": 49,
+          "b": 33,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 32
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 49,
+          "b": 33,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 32
+        },
+        "after": {
+          "a": 49,
+          "b": 33,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 32
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 49,
+          "b": 33,
+          "out": 16,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 32
+        },
+        "after": {
+          "a": 49,
+          "b": 33,
+          "out": 49,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 33
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 33,
+          "value": 49,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 49,
+          "b": 33,
+          "out": 49,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 33
+        },
+        "after": {
+          "a": 49,
+          "b": 34,
+          "out": 49,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 33
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 49,
+          "b": 34,
+          "out": 49,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 33
+        },
+        "after": {
+          "a": 83,
+          "b": 34,
+          "out": 49,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 33
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 83,
+          "b": 34,
+          "out": 49,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 33
+        },
+        "after": {
+          "a": 83,
+          "b": 34,
+          "out": 49,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 33
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 83,
+          "b": 34,
+          "out": 49,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 33
+        },
+        "after": {
+          "a": 83,
+          "b": 34,
+          "out": 83,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 34
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 34,
+          "value": 83,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 83,
+          "b": 34,
+          "out": 83,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 34
+        },
+        "after": {
+          "a": 83,
+          "b": 35,
+          "out": 83,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 34
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 83,
+          "b": 35,
+          "out": 83,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 34
+        },
+        "after": {
+          "a": 118,
+          "b": 35,
+          "out": 83,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 34
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 118,
+          "b": 35,
+          "out": 83,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 34
+        },
+        "after": {
+          "a": 118,
+          "b": 35,
+          "out": 83,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 34
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 118,
+          "b": 35,
+          "out": 83,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 34
+        },
+        "after": {
+          "a": 118,
+          "b": 35,
+          "out": 118,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 35
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 35,
+          "value": 118,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 118,
+          "b": 35,
+          "out": 118,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 35
+        },
+        "after": {
+          "a": 118,
+          "b": 36,
+          "out": 118,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 35
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 118,
+          "b": 36,
+          "out": 118,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 35
+        },
+        "after": {
+          "a": 154,
+          "b": 36,
+          "out": 118,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 35
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 154,
+          "b": 36,
+          "out": 118,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 35
+        },
+        "after": {
+          "a": 154,
+          "b": 36,
+          "out": 118,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 35
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 154,
+          "b": 36,
+          "out": 118,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 35
+        },
+        "after": {
+          "a": 154,
+          "b": 36,
+          "out": 154,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 36
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 36,
+          "value": 154,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 154,
+          "b": 36,
+          "out": 154,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 36
+        },
+        "after": {
+          "a": 154,
+          "b": 37,
+          "out": 154,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 36
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 154,
+          "b": 37,
+          "out": 154,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 36
+        },
+        "after": {
+          "a": 191,
+          "b": 37,
+          "out": 154,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 36
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 191,
+          "b": 37,
+          "out": 154,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 36
+        },
+        "after": {
+          "a": 191,
+          "b": 37,
+          "out": 154,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 36
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 191,
+          "b": 37,
+          "out": 154,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 36
+        },
+        "after": {
+          "a": 191,
+          "b": 37,
+          "out": 191,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 37
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 37,
+          "value": 191,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 191,
+          "b": 37,
+          "out": 191,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 37
+        },
+        "after": {
+          "a": 191,
+          "b": 38,
+          "out": 191,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 37
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 191,
+          "b": 38,
+          "out": 191,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 37
+        },
+        "after": {
+          "a": 229,
+          "b": 38,
+          "out": 191,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 37
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 229,
+          "b": 38,
+          "out": 191,
+          "c": 0,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 37
+        },
+        "after": {
+          "a": 229,
+          "b": 38,
+          "out": 191,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 37
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 229,
+          "b": 38,
+          "out": 191,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 37
+        },
+        "after": {
+          "a": 229,
+          "b": 38,
+          "out": 229,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 38
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 38,
+          "value": 229,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 229,
+          "b": 38,
+          "out": 229,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 38
+        },
+        "after": {
+          "a": 229,
+          "b": 39,
+          "out": 229,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 38
+        },
+        "executed_pc": 3,
+        "ir": 36,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 229,
+          "b": 39,
+          "out": 229,
+          "c": 0,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 38
+        },
+        "after": {
+          "a": 12,
+          "b": 39,
+          "out": 229,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 38
+        },
+        "executed_pc": 4,
+        "ir": 32,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 12,
+          "b": 39,
+          "out": 229,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 38
+        },
+        "after": {
+          "a": 12,
+          "b": 39,
+          "out": 229,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 38
+        },
+        "executed_pc": 5,
+        "ir": 98,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 12,
+          "b": 39,
+          "out": 229,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 38
+        },
+        "after": {
+          "a": 12,
+          "b": 39,
+          "out": 12,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 39
+        },
+        "executed_pc": 2,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 39,
+          "value": 12,
+          "source": "A",
+          "pc": 2
+        },
+        "error": null
+      }
+    ]
+  },
+  "countdown": {
+    "program_hex": "40 02 75 23 61 00 00 00",
+    "data_hex": "05 00 00 00 00 00 00 00",
+    "outputs": [
+      {
+        "run_id": 1,
+        "seq": 1,
+        "value": 5,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 2,
+        "value": 4,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 3,
+        "value": 3,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 4,
+        "value": 2,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 5,
+        "value": 1,
+        "source": "A",
+        "pc": 1
+      },
+      {
+        "run_id": 1,
+        "seq": 6,
+        "value": 0,
+        "source": "A",
+        "pc": 1
+      }
+    ],
+    "final": {
+      "a": 0,
+      "b": 0,
+      "out": 0,
+      "c": 1,
+      "cmp": null,
+      "pc": 5,
+      "status": "HALT",
+      "out_seq": 6
+    },
+    "steps": [
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 0,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 5,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 0,
+        "ir": 64,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 5,
+          "b": 0,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 1,
+          "value": 5,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 0,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 5,
+          "b": 0,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 2,
+        "ir": 117,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 0,
+          "out": 5,
+          "c": 0,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 4,
+          "b": 0,
+          "out": 5,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 3,
+        "ir": 35,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 4,
+          "b": 0,
+          "out": 5,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 4,
+          "b": 0,
+          "out": 5,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 4,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 4,
+          "b": 0,
+          "out": 5,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 4,
+          "b": 0,
+          "out": 4,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 2,
+          "value": 4,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 4,
+          "b": 0,
+          "out": 4,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 4,
+          "b": 0,
+          "out": 4,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 2,
+        "ir": 117,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 4,
+          "b": 0,
+          "out": 4,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 3,
+          "b": 0,
+          "out": 4,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 3,
+        "ir": 35,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 0,
+          "out": 4,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 3,
+          "b": 0,
+          "out": 4,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "executed_pc": 4,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 0,
+          "out": 4,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 2
+        },
+        "after": {
+          "a": 3,
+          "b": 0,
+          "out": 3,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 3,
+          "value": 3,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 0,
+          "out": 3,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 3,
+          "b": 0,
+          "out": 3,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 2,
+        "ir": 117,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 0,
+          "out": 3,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 2,
+          "b": 0,
+          "out": 3,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 3,
+        "ir": 35,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 0,
+          "out": 3,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 2,
+          "b": 0,
+          "out": 3,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "executed_pc": 4,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 0,
+          "out": 3,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 3
+        },
+        "after": {
+          "a": 2,
+          "b": 0,
+          "out": 2,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 4,
+          "value": 2,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 0,
+          "out": 2,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 2,
+          "b": 0,
+          "out": 2,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 2,
+        "ir": 117,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 2,
+          "b": 0,
+          "out": 2,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 2,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 3,
+        "ir": 35,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 2,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 2,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "executed_pc": 4,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 2,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 4
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 5,
+          "value": 1,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 2,
+        "ir": 117,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 1,
+          "b": 0,
+          "out": 1,
+          "c": 1,
+          "cmp": null,
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 1,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 3,
+        "ir": 35,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 1,
+          "c": 1,
+          "cmp": null,
+          "pc": 4,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 1,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "executed_pc": 4,
+        "ir": 97,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 1,
+          "c": 1,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 5
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 1,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 6,
+          "value": 0,
+          "source": "A",
+          "pc": 1
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 1,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "executed_pc": 2,
+        "ir": 117,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 6
+        },
+        "after": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 1,
+          "cmp": null,
+          "pc": 5,
+          "status": "HALT",
+          "out_seq": 6
+        },
+        "executed_pc": 5,
+        "ir": 0,
+        "output": null,
+        "error": null
+      }
+    ]
+  },
+  "maximum": {
+    "program_hex": "40 51 26 C5 66 12 02 00",
+    "data_hex": "03 05 00 00 00 00 00 00",
+    "outputs": [
+      {
+        "run_id": 1,
+        "seq": 1,
+        "value": 5,
+        "source": "A",
+        "pc": 6
+      }
+    ],
+    "final": {
+      "a": 5,
+      "b": 5,
+      "out": 5,
+      "c": 0,
+      "cmp": "LT",
+      "pc": 7,
+      "status": "HALT",
+      "out_seq": 1
+    },
+    "steps": [
+      {
+        "before": {
+          "a": 0,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 0,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 3,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 0,
+        "ir": 64,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 0,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 1,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 3,
+          "b": 5,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 1,
+        "ir": 81,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 5,
+          "out": 0,
+          "c": 0,
+          "cmp": null,
+          "pc": 2,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 3,
+          "b": 5,
+          "out": 0,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 2,
+        "ir": 38,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 5,
+          "out": 0,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 3,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 3,
+          "b": 5,
+          "out": 0,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 3,
+        "ir": 197,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 3,
+          "b": 5,
+          "out": 0,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 5,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 5,
+          "b": 5,
+          "out": 0,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 6,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "executed_pc": 5,
+        "ir": 18,
+        "output": null,
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 5,
+          "out": 0,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 6,
+          "status": "RUNNING",
+          "out_seq": 0
+        },
+        "after": {
+          "a": 5,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 7,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "executed_pc": 6,
+        "ir": 2,
+        "output": {
+          "run_id": 1,
+          "seq": 1,
+          "value": 5,
+          "source": "A",
+          "pc": 6
+        },
+        "error": null
+      },
+      {
+        "before": {
+          "a": 5,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 7,
+          "status": "RUNNING",
+          "out_seq": 1
+        },
+        "after": {
+          "a": 5,
+          "b": 5,
+          "out": 5,
+          "c": 0,
+          "cmp": "LT",
+          "pc": 7,
+          "status": "HALT",
+          "out_seq": 1
+        },
+        "executed_pc": 7,
+        "ir": 0,
+        "output": null,
+        "error": null
+      }
+    ]
+  }
+}

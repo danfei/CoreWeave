@@ -1,0 +1,10 @@
+{
+  "isa": "2.0 redesigned, incompatible with V1",
+  "passed": true,
+  "test_groups": 9,
+  "single_step_cases": 1272071,
+  "maximum_demo_pairs": 65536,
+  "countdown_start_values": 256,
+  "demonstrations": 6,
+  "seconds": 15.537
+}
